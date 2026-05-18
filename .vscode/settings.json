@@ -1,0 +1,6 @@
+{
+    "markdown.marp.themes": [
+        "./styles/page_Agro.css",
+        "./styles/slide_Agro.css"
+    ]
+}
